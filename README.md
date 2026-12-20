@@ -1,4 +1,4 @@
-# 🤖 AI-Tech ERP
+# 🤖 TeamFlow ERP
 
 An **AI-Powered Enterprise Resource Planning (ERP) System** designed to simplify and automate organizational operations through a centralized web-based platform.
 
@@ -14,7 +14,7 @@ The system provides role-based access for **Admin, Manager, and Employee**, with
 
 ## 📌 About The Project
 
-**AI-Tech ERP** is a full-stack ERP platform that brings multiple organizational processes together in one system.
+**TeamFlow ERP** is a full-stack ERP platform that brings multiple organizational processes together in one system.
 
 The goal of the project is to reduce manual administrative work, improve task management, provide meaningful dashboards, and use AI capabilities to assist employees and managers in their daily operations.
 
@@ -191,7 +191,7 @@ Different users receive access according to their assigned role.
 ## 📂 Project Structure
 
 ```text
-AI-Tech-Erp/
+Team-Flow-ERP/
 │
 ├── backend/
 │   └── Spring Boot Backend
@@ -221,8 +221,8 @@ AI-Tech-Erp/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/faisalkhan-fk/AI-Tech-Erp.git
-cd AI-Tech-Erp
+git clone https://github.com/faisalkhan-fk/Team-Flow-ERP.git
+cd Team-Flow-ERP
 ```
 
 ### 2. Frontend Setup
@@ -250,7 +250,7 @@ Then run the Spring Boot application.
 Example MySQL configuration:
 
 ```properties
-spring.datasource.url=jdbc:mysql://localhost:3306/ai_tech_erp
+spring.datasource.url=jdbc:mysql://localhost:3306/teamflow_erp
 spring.datasource.username=root
 spring.datasource.password=YOUR_PASSWORD
 
@@ -306,7 +306,7 @@ Tasks  Attendance Leave
 
 ```text
 ┌───────────────────────────────┐
-│          AI-Tech ERP          │
+│         TeamFlow ERP          │
 ├───────────────────────────────┤
 │ 👥 Employee Management        │
 │ 🕐 Attendance Management      │
@@ -356,7 +356,7 @@ Tasks  Attendance Leave
 
 ### 💻 GitHub Repository
 
-👉 https://github.com/faisalkhan-fk/AI-Tech-Erp
+👉 https://github.com/faisalkhan-fk/Team-Flow-ERP
 
 ---
 

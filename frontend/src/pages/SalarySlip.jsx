@@ -50,7 +50,7 @@ export default function SalarySlip() {
         {/* Header */}
         <div className="border-b-4 border-primary pb-4 mb-6 flex justify-between items-center">
           <div>
-            <h1 className="text-3xl font-extrabold text-primary">AI Tech ERP</h1>
+            <h1 className="text-3xl font-extrabold text-primary">TeamFlow ERP</h1>
             <p className="text-gray-500 text-sm mt-1">123 Tech Park, Silicon Valley, CA</p>
           </div>
           <div className="text-right">

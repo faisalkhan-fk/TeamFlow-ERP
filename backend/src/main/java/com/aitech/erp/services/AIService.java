@@ -82,7 +82,7 @@ public class AIService {
     
     if (lower.contains("employee") || lower.contains("staff") || lower.contains("team")) {
       long empCount = employeeRepository.count();
-      return "Currently there are " + empCount + " employee(s) registered in the AI Tech ERP system.";
+      return "Currently there are " + empCount + " employee(s) registered in the TeamFlow ERP system.";
     }
 
     if (lower.contains("project")) {
@@ -107,6 +107,6 @@ public class AIService {
       return "Core working hours are 10:00 AM - 6:00 PM. Total check-in log records: " + attCount + ".";
     }
 
-    return "🤖 AI Assistant Response to '" + query + "': Everything in AI Tech ERP is functioning normally. You can ask me about employees, projects, tasks, attendance, or leave policies!";
+    return "🤖 AI Assistant Response to '" + query + "': Everything in TeamFlow ERP is functioning normally. You can ask me about employees, projects, tasks, attendance, or leave policies!";
   }
 }

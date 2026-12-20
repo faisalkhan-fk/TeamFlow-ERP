@@ -80,7 +80,7 @@ export default function Login() {
 
                     <div className="text-center mb-6">
                         <h2 className="text-3xl font-extrabold text-primary">
-                            AI Tech ERP
+                            TeamFlow ERP
                         </h2>
 
                         <p className="text-gray-500 mt-1 text-sm">
@@ -158,7 +158,7 @@ export default function Login() {
                 <div className="border-t pt-4 text-center">
 
                     <p className="text-xs text-gray-500 mb-2">
-                        New to AI Tech ERP?
+                        New to TeamFlow ERP?
                     </p>
 
                     <Link

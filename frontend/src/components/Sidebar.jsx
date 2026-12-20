@@ -8,7 +8,7 @@ export default function Sidebar() {
   return (
     <div className="w-64 bg-secondary text-white h-screen fixed shadow-lg overflow-y-auto pb-6">
       <div className="p-6 text-2xl font-black border-b border-gray-700 tracking-wider flex items-center gap-2">
-        <span>🤖</span> AI Tech ERP
+        <span>🤖</span> TeamFlow ERP
       </div>
       <ul className="mt-4 flex flex-col space-y-1">
         <li><Link to="/dashboard" className={`block py-3 px-6 transition ${getActive('/dashboard')}`}>📊 Dashboard</Link></li>

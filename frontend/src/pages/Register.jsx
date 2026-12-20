@@ -85,7 +85,7 @@ export default function Register() {
     <div className="min-h-screen bg-gray-50 flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
       <form onSubmit={handleRegister} className="bg-white p-8 rounded-lg shadow-xl w-full max-w-md border-t-4 border-primary">
         <div className="text-center mb-6">
-          <h2 className="text-3xl font-extrabold text-primary">AI Tech ERP</h2>
+          <h2 className="text-3xl font-extrabold text-primary">TeamFlow ERP</h2>
           <p className="text-gray-500 mt-1 text-sm">Create a new account</p>
         </div>
 
@@ -133,7 +133,7 @@ export default function Register() {
             <input 
               className="w-full border border-gray-300 p-2 rounded focus:outline-none focus:ring-2 focus:ring-primary text-sm" 
               type="email"
-              placeholder="e.g. john@aitech.com" 
+              placeholder="e.g. john@teamflow.com" 
               value={email} 
               onChange={e => setEmail(e.target.value)} 
               required 

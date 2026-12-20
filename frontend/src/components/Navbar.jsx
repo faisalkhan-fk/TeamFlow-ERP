@@ -81,7 +81,7 @@ export default function Navbar() {
   return (
     <div className="h-16 bg-white shadow-md flex items-center justify-between px-6 ml-64 sticky top-0 z-10">
       <div className="flex items-center gap-3">
-        <div className="text-xl font-bold text-gray-800">Welcome to AI Tech ERP</div>
+        <div className="text-xl font-bold text-gray-800">Welcome to TeamFlow ERP</div>
       </div>
       <div className="flex items-center space-x-6">
         

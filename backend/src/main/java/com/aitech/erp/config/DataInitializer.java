@@ -76,7 +76,7 @@ public class DataInitializer implements CommandLineRunner {
             adminEmp.setUser(savedAdmin);
             adminEmp.setFirstName("Super");
             adminEmp.setLastName("Admin");
-            adminEmp.setEmail("admin@aitech.com");
+            adminEmp.setEmail("admin@teamflow.com");
             adminEmp.setSalary(75000.0);
             employeeRepository.save(adminEmp);
         }
@@ -95,7 +95,7 @@ public class DataInitializer implements CommandLineRunner {
             defaultEmp.setUser(savedEmp);
             defaultEmp.setFirstName("Default");
             defaultEmp.setLastName("Employee");
-            defaultEmp.setEmail("employee@aitech.com");
+            defaultEmp.setEmail("employee@teamflow.com");
             defaultEmp.setSalary(45000.0);
             employeeRepository.save(defaultEmp);
         }

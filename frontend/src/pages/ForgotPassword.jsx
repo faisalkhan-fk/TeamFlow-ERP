@@ -34,12 +34,12 @@ export default function ForgotPassword() {
     <div className="min-h-screen bg-gray-50 flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
       <form onSubmit={handleSendOtp} className="bg-white p-8 rounded-lg shadow-xl w-full max-w-md border-t-4 border-primary">
         <div className="text-center mb-6">
-          <h2 className="text-3xl font-extrabold text-primary">AI Tech ERP</h2>
+          <h2 className="text-3xl font-extrabold text-primary">TeamFlow ERP</h2>
           <p className="mt-2 text-sm font-semibold text-gray-700">Forgot Password</p>
         </div>
 
         <p className="text-sm text-gray-600 mb-6 text-center">
-          Enter the email associated with your AI Tech ERP account.
+          Enter the email associated with your TeamFlow ERP account.
         </p>
 
         {error && <div className="bg-red-100 text-red-600 p-3 rounded mb-4 text-xs font-semibold text-center">{error}</div>}
@@ -51,7 +51,7 @@ export default function ForgotPassword() {
             <input 
               className="w-full border border-gray-300 p-2.5 rounded focus:outline-none focus:ring-2 focus:ring-primary text-sm" 
               type="email"
-              placeholder="e.g. john@aitech.com" 
+              placeholder="e.g. john@teamflow.com" 
               value={email} 
               onChange={e => setEmail(e.target.value)} 
               required 
